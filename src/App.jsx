@@ -1,14 +1,13 @@
 
 import './App.css'
-import EmpRegister from './EmpRegister'
-import RegisterForm from './RegisterForm'
+import EmployeeForm from './features/EmployeeForm'
+
 
 function App() {
 
   return (
     <>
-     <RegisterForm/>
-     <EmpRegister/>
+    <EmployeeForm/>
     </>
   )
 }
